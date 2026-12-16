@@ -1,35 +1,38 @@
-# Ogo Ozegbe & Company — website starter
+# Ogo Ozegbe & Company Website
 
-A premium, responsive Next.js starter for an established Nigerian estate surveying, valuation and real estate consultancy practice.
+This is a Next.js 14 website starter. **Important: when uploading to GitHub, put `package.json`, `app/`, and the other project files directly in the repository root. Do not leave them inside an extra nested folder.**
 
-## Included
-- Corporate homepage with a premium forest-green / champagne-gold identity
-- Responsive navigation and mobile menu
-- Service overview, company history and office locations
-- Sale and rental property cards with basic category filtering
-- Valuation / consultation enquiry form (front-end demo only)
-- Admin dashboard preview at `/admin` with sample listing data
-- SEO metadata and accessible layout foundations
+## Deploy with GitHub + Vercel
+
+1. Create/open the GitHub repository for this website.
+2. Upload the *contents* of this folder (not the outer folder itself). At the top level of the GitHub repository you should see:
+   - `package.json`
+   - `app/`
+   - `next.config.mjs`
+   - `tsconfig.json`
+3. Commit the files to the `main` branch.
+4. In Vercel, import that GitHub repository (or open the existing project and connect the repository).
+5. In **Settings → Build and Deployment** set:
+   - Framework Preset: **Next.js**
+   - Root Directory: **./** (repository root)
+   - Build Command: leave the default (`npm run build`)
+   - Output Directory: leave blank/default
+   - Install Command: leave the default
+6. Redeploy from the `main` branch.
 
 ## Run locally
-1. Install Node.js 20 or newer.
-2. Extract this project.
-3. In the project folder run:
-   ```bash
-   npm install
-   npm run dev
-   ```
-4. Open http://localhost:3000
 
-## Important before launch
-This is a front-end starter, not a production-connected property platform yet.
+Use Node.js 20 or newer:
+```bash
+npm install
+npm run dev
+```
+Then open http://localhost:3000.
+
+## Before going live
+
+This is a front-end starter, not a production-connected property platform.
 - Replace demo property photos and sample listings with company-approved material.
-- Confirm all service claims, NIESV / ESVARBON / CAC details, office addresses and contact numbers.
-- Connect enquiry forms to a secure backend / company email.
-- Add authenticated admin access and database-backed listing management (e.g. Supabase).
-- Configure domain, SSL, analytics, backups and privacy / cookie notices.
-- Obtain written approval before publishing client names, testimonials, assignments or property details.
-
-## Suggested domain
-Check availability for `ogoozegbe.com` first, then `ogoozegbe.com.ng` or `ogoozegbeandco.com`.
-No domain has been purchased or connected by this starter.
+- Confirm all service claims, professional credentials, office addresses and contact numbers.
+- The enquiry form and admin screen are demonstrations; connect a secure backend/email service and add authentication before accepting real client data.
+- Configure the real domain and update the metadata URL before launch.
